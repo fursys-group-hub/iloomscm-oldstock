@@ -281,7 +281,6 @@ th.iloom-col-filter-active::after {
   </div>
 </div>
 
-
 <style>
 .iloom-nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #E0E0E0;z-index:1000;font-family:'Noto Sans KR','Montserrat',sans-serif}
 .iloom-nav-inner{max-width:1400px;margin:0 auto;padding:0 16px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
@@ -311,7 +310,6 @@ th.iloom-col-filter-active::after {
 <a class="iloom-tab auth-hide" href="../coupang/">쿠팡가능수량 계산</a>
 <a class="iloom-tab auth-hide" href="../vn-monitoring/">VN 간단 모니터링</a>
 <a class="iloom-tab auth-hide" href="../shortage-check/">부족분 간단 점검</a>
-<a class="iloom-tab auth-hide" href="../shortage-forecast/">부족일자 예측</a>
 <a class="iloom-tab auth-hide" href="../cumulative/">누적재고관리</a>
 <a class="iloom-tab active auth-hide" href="../sku-status/">운영품목 현황</a>
 <a class="iloom-tab auth-hide" href="../matching/">짝맞추기</a>
@@ -715,8 +713,8 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
 <div class="ss-head">
   <h1>운영품목 현황</h1>
   <span class="sub">양지센터 SKU · 공장도가 기준</span>
-  <span class="sub">· 재고기준 2026-11-11</span>
-  <span class="sub">· 2026-11</span>
+  <span class="sub">· 재고기준 2026-12-09</span>
+  <span class="sub">· 2026-12</span>
 </div>
 
 
@@ -732,27 +730,27 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
     
     <div class="ss-summary">
       <div class="ss-sum-title">전월 대비
-        (2026-09 → 2026-11)
+        (2026-09 → 2026-12)
       </div>
       <div class="ss-sum-grid">
         
           
           <div class="ss-sum-item">
             <span class="ss-sum-label">운영품목</span>
-            <span class="ss-sum-metric">품목수 <b>5,991</b> <span class="neg">▼65</span></span>
+            <span class="ss-sum-metric">품목수 <b>5,965</b> <span class="neg">▼91</span></span>
           </div>
         
           
           <div class="ss-sum-item">
             <span class="ss-sum-label">재고보유</span>
-            <span class="ss-sum-metric">품목수 <b>4,861</b> <span class="neg">▼131</span></span>
+            <span class="ss-sum-metric">품목수 <b>4,926</b> <span class="neg">▼66</span></span>
           </div>
         
         
         
         <div class="ss-sum-item">
           <span class="ss-sum-label">재고금액</span>
-          <span class="ss-sum-metric"><b>14,100.0</b>백만 <span class="pos">▲1,567.8</span></span>
+          <span class="ss-sum-metric"><b>15,943.5</b>백만 <span class="pos">▲3,411.3</span></span>
         </div>
       </div>
     </div>
@@ -761,7 +759,7 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
     <table class="pivot">
       <thead>
         <tr>
-          <th rowspan="2" colspan="2" class="no-filter">2026-11</th>
+          <th rowspan="2" colspan="2" class="no-filter">2026-12</th>
           <th colspan="4">품목수</th>
           <th colspan="4">수량</th>
           <th colspan="4">재고금액 (공장도가, 백만원)</th>
@@ -789,40 +787,40 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               <td class="grp" rowspan="4">운영품목</td>
               <td class="lbl">재고</td>
               
-                <td>4,412</td>
+                <td>4,343</td>
               
-                <td>31</td>
-              
-                <td>1</td>
-              
-                <td>4,444</td>
-              
-              
-                <td>268,885</td>
-              
-                <td>1,031</td>
+                <td>50</td>
               
                 <td>1</td>
               
-                <td>269,917</td>
+                <td>4,394</td>
               
               
-                <td>13,308.0</td>
+                <td>288,410</td>
               
-                <td>59.5</td>
+                <td>2,084</td>
+              
+                <td>1</td>
+              
+                <td>290,495</td>
+              
+              
+                <td>14,994.9</td>
+              
+                <td>163.6</td>
               
                 <td>0.1</td>
               
-                <td>13,367.5</td>
+                <td>15,158.6</td>
               
               
-                <td>60.9</td>
+                <td>66.4</td>
               
-                <td>33.3</td>
+                <td>41.7</td>
               
                 <td>1.0</td>
               
-                <td>60.7</td>
+                <td>66.1</td>
               
             </tr>
           
@@ -831,40 +829,40 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               
               <td class="lbl">비재고</td>
               
-                <td>1,528</td>
+                <td>1,551</td>
               
-                <td>19</td>
-              
-                <td>-</td>
-              
-                <td>1,547</td>
-              
-              
-                <td>14,127</td>
-              
-                <td>138</td>
+                <td>20</td>
               
                 <td>-</td>
               
-                <td>14,265</td>
+                <td>1,571</td>
               
               
-                <td>715.9</td>
+                <td>13,695</td>
               
-                <td>16.5</td>
-              
-                <td>-</td>
-              
-                <td>732.4</td>
-              
-              
-                <td>9.2</td>
-              
-                <td>7.3</td>
+                <td>144</td>
               
                 <td>-</td>
               
-                <td>9.2</td>
+                <td>13,839</td>
+              
+              
+                <td>764.0</td>
+              
+                <td>20.7</td>
+              
+                <td>-</td>
+              
+                <td>784.7</td>
+              
+              
+                <td>8.8</td>
+              
+                <td>7.2</td>
+              
+                <td>-</td>
+              
+                <td>8.8</td>
               
             </tr>
           
@@ -873,40 +871,40 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               
               <td class="lbl">소계</td>
               
-                <td>5,940</td>
+                <td>5,894</td>
               
-                <td>50</td>
-              
-                <td>1</td>
-              
-                <td>5,991</td>
-              
-              
-                <td>283,012</td>
-              
-                <td>1,169</td>
+                <td>70</td>
               
                 <td>1</td>
               
-                <td>284,182</td>
+                <td>5,965</td>
               
               
-                <td>14,023.9</td>
+                <td>302,105</td>
               
-                <td>76.0</td>
+                <td>2,228</td>
+              
+                <td>1</td>
+              
+                <td>304,334</td>
+              
+              
+                <td>15,759.0</td>
+              
+                <td>184.3</td>
               
                 <td>0.1</td>
               
-                <td>14,100.0</td>
+                <td>15,943.3</td>
               
               
-                <td>47.6</td>
+                <td>51.3</td>
               
-                <td>23.4</td>
+                <td>31.8</td>
               
                 <td>1.0</td>
               
-                <td>47.4</td>
+                <td>51.0</td>
               
             </tr>
           
@@ -918,34 +916,12 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               
                 
                 
-                  <td class="pos">▲15</td>
+                  <td class="neg">▼31</td>
                 
               
                 
                 
-                  <td class="neg">▼79</td>
-                
-              
-                
-                
-                  <td class="neg">▼1</td>
-                
-              
-                
-                
-                  <td class="neg">▼65</td>
-                
-              
-            
-              
-                
-                
-                  <td class="pos">▲36,385</td>
-                
-              
-                
-                
-                  <td class="neg">▼869</td>
+                  <td class="neg">▼59</td>
                 
               
                 
@@ -955,19 +931,41 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               
                 
                 
-                  <td class="pos">▲35,515</td>
+                  <td class="neg">▼91</td>
                 
               
             
               
                 
                 
-                  <td class="pos">▲1,602.9</td>
+                  <td class="pos">▲55,478</td>
                 
               
                 
                 
-                  <td class="neg">▼35.1</td>
+                  <td class="pos">▲190</td>
+                
+              
+                
+                
+                  <td class="neg">▼1</td>
+                
+              
+                
+                
+                  <td class="pos">▲55,667</td>
+                
+              
+            
+              
+                
+                
+                  <td class="pos">▲3,338.0</td>
+                
+              
+                
+                
+                  <td class="pos">▲73.2</td>
                 
               
                 
@@ -977,7 +975,7 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               
                 
                 
-                  <td class="pos">▲1,567.8</td>
+                  <td class="pos">▲3,411.1</td>
                 
               
             
@@ -985,12 +983,12 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
               
               
-                <td class="pos">▲6.0</td>
+                <td class="pos">▲9.6</td>
               
             
               
               
-                <td class="pos">▲7.6</td>
+                <td class="pos">▲16.0</td>
               
             
               
@@ -1000,7 +998,7 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
               
               
-                <td class="pos">▲6.4</td>
+                <td class="pos">▲10.0</td>
               
             
           </tr>
@@ -1011,40 +1009,40 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               <td class="grp" rowspan="4">재고보유</td>
               <td class="lbl">재고</td>
               
-                <td>4,191</td>
+                <td>4,213</td>
               
-                <td>31</td>
-              
-                <td>1</td>
-              
-                <td>4,223</td>
-              
-              
-                <td>268,885</td>
-              
-                <td>1,031</td>
+                <td>50</td>
               
                 <td>1</td>
               
-                <td>269,917</td>
+                <td>4,264</td>
               
               
-                <td>13,308.0</td>
+                <td>288,411</td>
               
-                <td>59.5</td>
+                <td>2,084</td>
+              
+                <td>1</td>
+              
+                <td>290,496</td>
+              
+              
+                <td>14,995.1</td>
+              
+                <td>163.6</td>
               
                 <td>0.1</td>
               
-                <td>13,367.5</td>
+                <td>15,158.7</td>
               
               
-                <td>64.2</td>
+                <td>68.5</td>
               
-                <td>33.3</td>
+                <td>41.7</td>
               
                 <td>1.0</td>
               
-                <td>63.9</td>
+                <td>68.1</td>
               
             </tr>
           
@@ -1053,40 +1051,40 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               
               <td class="lbl">비재고</td>
               
-                <td>619</td>
+                <td>642</td>
               
-                <td>19</td>
-              
-                <td>-</td>
-              
-                <td>638</td>
-              
-              
-                <td>14,142</td>
-              
-                <td>138</td>
+                <td>20</td>
               
                 <td>-</td>
               
-                <td>14,280</td>
+                <td>662</td>
               
               
-                <td>715.9</td>
+                <td>13,710</td>
               
-                <td>16.5</td>
-              
-                <td>-</td>
-              
-                <td>732.4</td>
-              
-              
-                <td>22.8</td>
-              
-                <td>7.3</td>
+                <td>144</td>
               
                 <td>-</td>
               
-                <td>22.4</td>
+                <td>13,854</td>
+              
+              
+                <td>764.0</td>
+              
+                <td>20.7</td>
+              
+                <td>-</td>
+              
+                <td>784.7</td>
+              
+              
+                <td>21.4</td>
+              
+                <td>7.2</td>
+              
+                <td>-</td>
+              
+                <td>20.9</td>
               
             </tr>
           
@@ -1095,40 +1093,40 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               
               <td class="lbl">소계</td>
               
-                <td>4,810</td>
+                <td>4,855</td>
               
-                <td>50</td>
-              
-                <td>1</td>
-              
-                <td>4,861</td>
-              
-              
-                <td>283,027</td>
-              
-                <td>1,169</td>
+                <td>70</td>
               
                 <td>1</td>
               
-                <td>284,197</td>
+                <td>4,926</td>
               
               
-                <td>14,023.9</td>
+                <td>302,121</td>
               
-                <td>76.0</td>
+                <td>2,228</td>
+              
+                <td>1</td>
+              
+                <td>304,350</td>
+              
+              
+                <td>15,759.1</td>
+              
+                <td>184.3</td>
               
                 <td>0.1</td>
               
-                <td>14,100.0</td>
+                <td>15,943.5</td>
               
               
-                <td>58.8</td>
+                <td>62.2</td>
               
-                <td>23.4</td>
+                <td>31.8</td>
               
                 <td>1.0</td>
               
-                <td>58.5</td>
+                <td>61.8</td>
               
             </tr>
           
@@ -1140,34 +1138,12 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               
                 
                 
-                  <td class="neg">▼51</td>
+                  <td class="neg">▼6</td>
                 
               
                 
                 
-                  <td class="neg">▼79</td>
-                
-              
-                
-                
-                  <td class="neg">▼1</td>
-                
-              
-                
-                
-                  <td class="neg">▼131</td>
-                
-              
-            
-              
-                
-                
-                  <td class="pos">▲36,385</td>
-                
-              
-                
-                
-                  <td class="neg">▼869</td>
+                  <td class="neg">▼59</td>
                 
               
                 
@@ -1177,19 +1153,41 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               
                 
                 
-                  <td class="pos">▲35,515</td>
+                  <td class="neg">▼66</td>
                 
               
             
               
                 
                 
-                  <td class="pos">▲1,602.9</td>
+                  <td class="pos">▲55,479</td>
                 
               
                 
                 
-                  <td class="neg">▼35.1</td>
+                  <td class="pos">▲190</td>
+                
+              
+                
+                
+                  <td class="neg">▼1</td>
+                
+              
+                
+                
+                  <td class="pos">▲55,668</td>
+                
+              
+            
+              
+                
+                
+                  <td class="pos">▲3,338.1</td>
+                
+              
+                
+                
+                  <td class="pos">▲73.2</td>
                 
               
                 
@@ -1199,7 +1197,7 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
               
                 
                 
-                  <td class="pos">▲1,567.8</td>
+                  <td class="pos">▲3,411.3</td>
                 
               
             
@@ -1207,12 +1205,12 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
               
               
-                <td class="pos">▲8.1</td>
+                <td class="pos">▲11.5</td>
               
             
               
               
-                <td class="pos">▲7.6</td>
+                <td class="pos">▲16.0</td>
               
             
               
@@ -1222,7 +1220,7 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
               
               
-                <td class="pos">▲8.6</td>
+                <td class="pos">▲12.0</td>
               
             
           </tr>
@@ -1246,35 +1244,35 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
     
     <div class="ss-summary">
       <div class="ss-sum-title">전월 대비
-        (2026-09 → 2026-11) · 등급별 변동 분석
+        (2026-09 → 2026-12) · 등급별 변동 분석
       </div>
       
       <div class="ss-sum-grid">
         <div class="ss-sum-item">
           <span class="ss-sum-label">총 재고금액</span>
-          <span class="ss-sum-metric"><b>14,100.0</b>백만
+          <span class="ss-sum-metric"><b>15,943.5</b>백만
             
-            <span class="pos">▲1,567.8백만 (+12.5%)</span>
+            <span class="pos">▲3,411.3백만 (+27.2%)</span>
           </span>
         </div>
       </div>
       <div class="ss-movers">
         <span class="ss-movers-label">변동 주도 등급</span>
         
-          <span class="ss-mover pos">A ▲753백만</span>
+          <span class="ss-mover pos">A ▲1,527백만</span>
         
-          <span class="ss-mover pos">B ▲504백만</span>
+          <span class="ss-mover pos">B ▲1,351백만</span>
         
-          <span class="ss-mover pos">C ▲276백만</span>
+          <span class="ss-mover pos">C ▲513백만</span>
         
-          <span class="ss-mover pos">N ▲102백만</span>
+          <span class="ss-mover neg">D ▼86백만</span>
         
-          <span class="ss-mover neg">D ▼28백만</span>
+          <span class="ss-mover pos">N ▲72백만</span>
         
       </div>
       
       <div class="ss-cause">
-        <div><b>원인</b> · 전체 12.5% 증가 — 재고 순증가(입고&gt;출고) 추정</div>
+        <div><b>원인</b> · 전체 27.2% 증가 — 재고 순증가(입고&gt;출고) 추정</div>
         
       </div>
       
@@ -1306,54 +1304,28 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
               
               
-              <td class="grp" rowspan="2">A</td>
+              <td class="grp" rowspan="1">A</td>
             
             <td class="lbl">사용</td>
             
-              <td>2,056,630,300</td>
+              <td>2,098,608,510</td>
             
-              <td>731,459,900</td>
+              <td>792,059,900</td>
             
-              <td>3,010,311,050</td>
+              <td>3,682,730,980</td>
             
               <td>-</td>
             
-            <td>5,798,401,250</td>
-            <td>41.1%</td>
+            <td>6,573,399,390</td>
+            <td>41.2%</td>
             <td>0.00</td>
             
             
               <td class="pos">
-                761,829,850
+                1,536,827,990
               </td>
               <td class="pos">
-                ▲0.9%p
-              </td>
-            
-          </tr>
-        
-          <tr>
-            
-            <td class="lbl">개발</td>
-            
-              <td>-</td>
-            
-              <td>-</td>
-            
-              <td>1,214,000</td>
-            
-              <td>-</td>
-            
-            <td>1,214,000</td>
-            <td>0.0%</td>
-            <td>0.00</td>
-            
-            
-              <td class="neg">
-                -9,009,500
-              </td>
-              <td class="neg">
-                ▼0.1%p
+                ▲1.0%p
               </td>
             
           </tr>
@@ -1366,24 +1338,24 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
             <td class="lbl">사용</td>
             
-              <td>603,394,140</td>
+              <td>686,644,510</td>
             
-              <td>310,675,500</td>
+              <td>341,477,900</td>
             
-              <td>1,890,953,490</td>
+              <td>2,646,718,480</td>
             
-              <td>51,688,440</td>
+              <td>25,788,330</td>
             
-            <td>2,856,711,570</td>
-            <td>20.3%</td>
+            <td>3,700,629,220</td>
+            <td>23.2%</td>
             <td>0.00</td>
             
             
               <td class="pos">
-                503,673,880
+                1,347,591,530
               </td>
               <td class="pos">
-                ▲1.5%p
+                ▲4.4%p
               </td>
             
           </tr>
@@ -1396,17 +1368,17 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
               <td>-</td>
             
-              <td>173,000</td>
+              <td>96,800</td>
             
-              <td>-</td>
+              <td>3,032,370</td>
             
-            <td>173,000</td>
+            <td>3,129,170</td>
             <td>0.0%</td>
             <td>0.00</td>
             
             
               <td class="pos">
-                173,000
+                3,129,170
               </td>
               <td class="pos">
                 ▲0.0%p
@@ -1422,24 +1394,24 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
             <td class="lbl">사용</td>
             
-              <td>373,158,820</td>
+              <td>362,993,490</td>
             
-              <td>167,639,500</td>
+              <td>221,326,500</td>
             
-              <td>2,148,518,270</td>
+              <td>2,295,456,075</td>
             
-              <td>292,635,014</td>
+              <td>297,752,132</td>
             
-            <td>2,981,951,604</td>
-            <td>21.1%</td>
+            <td>3,177,528,197</td>
+            <td>19.9%</td>
             <td>0.00</td>
             
             
               <td class="pos">
-                275,301,089
+                470,877,682
               </td>
               <td class="neg">
-                ▼0.4%p
+                ▼1.7%p
               </td>
             
           </tr>
@@ -1452,20 +1424,20 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
               <td>-</td>
             
-              <td>861,900</td>
-            
               <td>-</td>
             
-            <td>861,900</td>
-            <td>0.0%</td>
+              <td>42,304,050</td>
+            
+            <td>42,304,050</td>
+            <td>0.3%</td>
             <td>0.00</td>
             
             
               <td class="pos">
-                861,900
+                42,304,050
               </td>
               <td class="pos">
-                ▲0.0%p
+                ▲0.3%p
               </td>
             
           </tr>
@@ -1478,24 +1450,24 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
             <td class="lbl">사용</td>
             
-              <td>46,329,540</td>
+              <td>32,330,540</td>
             
-              <td>23,302,560</td>
+              <td>21,464,790</td>
             
-              <td>169,530,200</td>
+              <td>127,631,450</td>
             
               <td>-</td>
             
-            <td>239,162,300</td>
-            <td>1.7%</td>
+            <td>181,426,780</td>
+            <td>1.1%</td>
             <td>0.00</td>
             
             
               <td class="neg">
-                -28,004,090
+                -85,739,610
               </td>
               <td class="neg">
-                ▼0.4%p
+                ▼1.0%p
               </td>
             
           </tr>
@@ -1508,24 +1480,24 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
             <td class="lbl">사용</td>
             
-              <td>291,541,200</td>
+              <td>264,873,910</td>
             
-              <td>234,602,800</td>
+              <td>259,761,200</td>
             
-              <td>622,673,410</td>
+              <td>547,450,280</td>
             
-              <td>192,645,000</td>
+              <td>170,265,460</td>
             
-            <td>1,341,462,410</td>
-            <td>9.5%</td>
+            <td>1,242,350,850</td>
+            <td>7.8%</td>
             <td>0.00</td>
             
             
               <td class="pos">
-                112,930,673
+                13,819,113
               </td>
               <td class="neg">
-                ▼0.3%p
+                ▼2.0%p
               </td>
             
           </tr>
@@ -1534,24 +1506,24 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
             <td class="lbl">개발</td>
             
-              <td>3,765,410</td>
+              <td>17,642,510</td>
             
-              <td>18,532,400</td>
+              <td>48,964,000</td>
             
-              <td>27,178,000</td>
+              <td>39,735,950</td>
             
-              <td>-</td>
+              <td>12,482,760</td>
             
-            <td>49,475,810</td>
-            <td>0.4%</td>
+            <td>118,825,220</td>
+            <td>0.7%</td>
             <td>0.00</td>
             
             
-              <td class="neg">
-                -11,211,490
+              <td class="pos">
+                58,137,920
               </td>
-              <td class="neg">
-                ▼0.1%p
+              <td class="pos">
+                ▲0.3%p
               </td>
             
           </tr>
@@ -1568,17 +1540,17 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
               <td>-</td>
             
-              <td>10,961,700</td>
+              <td>10,752,600</td>
             
               <td>-</td>
             
-            <td>10,961,700</td>
+            <td>10,752,600</td>
             <td>0.1%</td>
             <td>0.00</td>
             
             
               <td class="neg">
-                -2,705,200
+                -2,914,300
               </td>
               <td class="neg">
                 ▼0.0%p
@@ -1620,21 +1592,21 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
             <td class="lbl">사용</td>
             
-              <td>4,837,000</td>
+              <td>5,251,600</td>
             
               <td>-</td>
             
-              <td>4,089,500</td>
+              <td>2,816,600</td>
             
               <td>-</td>
             
-            <td>8,926,500</td>
+            <td>8,068,200</td>
             <td>0.1%</td>
             <td>0.00</td>
             
             
               <td class="neg">
-                -12,811,900
+                -13,670,200
               </td>
               <td class="neg">
                 ▼0.1%p
@@ -1676,24 +1648,24 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
             <td class="lbl">사용</td>
             
-              <td>122,130,740</td>
+              <td>92,953,710</td>
             
-              <td>239,427,660</td>
+              <td>255,308,920</td>
             
-              <td>416,733,110</td>
+              <td>509,541,760</td>
             
-              <td>8,021,700</td>
+              <td>7,130,400</td>
             
-            <td>786,313,210</td>
-            <td>5.6%</td>
+            <td>864,934,790</td>
+            <td>5.4%</td>
             <td>0.00</td>
             
             
-              <td class="neg">
-                -7,315,680
+              <td class="pos">
+                71,305,900
               </td>
               <td class="neg">
-                ▼0.8%p
+                ▼0.9%p
               </td>
             
           </tr>
@@ -1702,21 +1674,21 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
             
             <td class="lbl">개발</td>
             
-              <td>8,810,750</td>
+              <td>5,573,950</td>
             
               <td>-</td>
             
-              <td>9,483,780</td>
+              <td>8,483,500</td>
             
               <td>-</td>
             
-            <td>18,294,530</td>
+            <td>14,057,450</td>
             <td>0.1%</td>
             <td>0.00</td>
             
             
               <td class="neg">
-                -8,730,460
+                -12,967,540
               </td>
               <td class="neg">
                 ▼0.1%p
@@ -1754,13 +1726,13 @@ new MutationObserver(function(){ later(120); }).observe(document.documentElement
         
         <tr class="total">
           <td class="lbl" colspan="2">합 계</td>
-          <td>3,510,597,900</td><td>1,725,640,320</td><td>8,318,727,605</td><td>544,990,154</td>
-          <td>14,099,955,979</td>
+          <td>3,566,872,730</td><td>1,940,363,210</td><td>9,877,460,670</td><td>558,755,502</td>
+          <td>15,943,452,112</td>
           <td>100%</td>
           <td>0.00</td>
           
-            <td class="pos">1,567,760,682</td>
-            <td class="pos" title="총 재고금액 증감률">▲12.5%</td>
+            <td class="pos">3,411,256,815</td>
+            <td class="pos" title="총 재고금액 증감률">▲27.2%</td>
           
         </tr>
       </tbody>
